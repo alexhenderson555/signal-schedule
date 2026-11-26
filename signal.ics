@@ -8,201 +8,8 @@ X-WR-TIMEZONE:Europe/Kaliningrad
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:db88e664076164ffbbb6@signal-schedule
-DTSTAMP:20261122T143924Z
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261116
-SUMMARY:Вампиры: Маскарад - Вендетта
-LOCATION:Сигнал\, Леонова 22\, Калининград
-DESCRIPTION:Настольная игра\, где участники вы
- ступают в роли вампиров\, плетущих интри
- ги в Чикаго. Нужно собирать колоду\, блеф
- овать и бороться за власть. Мастер игры - 
- Никита.\nhttps://t.me/signalkld/12424
-URL:https://t.me/signalkld/12424
-END:VEVENT
-BEGIN:VEVENT
-UID:6d8b67e342636ba41bde@signal-schedule
-DTSTAMP:20261122T143924Z
-DTSTART:20261115T090000Z
-DTEND:20261115T100000Z
-SUMMARY:Каппинг в Башне
-LOCATION:Башня\, Горького 116\, Калининград
-DESCRIPTION:Профессиональная дегустация кофе\
- , на которой участники сравнят кофейные 
- лоты из разных стран и от разных обжарщи
- ков. Обсудим\, почему кофе отличается по 
- вкусу и чем зерна из разных регионов отл
- ичаются друг от друга.\nhttps://t.me/signalkld/12486
-URL:https://t.me/signalkld/12486
-END:VEVENT
-BEGIN:VEVENT
-UID:1bf1bd39d54334660596@signal-schedule
-DTSTAMP:20261122T143924Z
-DTSTART:20261115T110000Z
-DTEND:20261115T180000Z
-SUMMARY:День во вселенной «Сумерек»
-LOCATION:Сигнал\, Леонова 22\, Калининград
-DESCRIPTION:Тематический день по саге «Сумерк
- и»: настольные игры\, сборка LEGO\, создание
-  оберегов\, просмотр фильмов\, викторина 
- и тематическое меню.\nhttps://t.me/signalkld/12399
-URL:https://t.me/signalkld/12399
-END:VEVENT
-BEGIN:VEVENT
-UID:fbf18b7c2aabcd3ec6f8@signal-schedule
-DTSTAMP:20261122T143924Z
-DTSTART:20261115T110000Z
-DTEND:20261115T120000Z
-SUMMARY:Сборка дома Калленов из LEGO
-LOCATION:Сигнал\, Леонова 22\, Калининград
-DESCRIPTION:Участникам предлагается собрать к
- ультовый особняк Калленов из 2001 детали LE
- GO в рамках Дня Сумерек 2. В наборе также п
- редставлены красный пикап Беллы и фигур
- ки персонажей. Мастер - Лилуша.\nhttps://t.me/sign
- alkld/12504
-URL:https://t.me/signalkld/12504
-END:VEVENT
-BEGIN:VEVENT
-UID:bb68761b2c8588acd371@signal-schedule
-DTSTAMP:20261122T143924Z
-DTSTART:20261115T113000Z
-DTEND:20261115T123000Z
-SUMMARY:Мафия: Сумерки
-LOCATION:Сигнал\, Леонова 22\, Калининград
-DESCRIPTION:Авторская детективная игра по мот
- ивам «Сумерек». Участники делятся на вам
- пиров\, оборотней и мирных жителей. Масте
- р игры - Лера. Количество игроков: от 16 до 
- 18.\nhttps://t.me/signalkld/12415
-URL:https://t.me/signalkld/12415
-END:VEVENT
-BEGIN:VEVENT
-UID:89880b2c4cb94fd7658b@signal-schedule
-DTSTAMP:20261122T143924Z
-DTSTART:20261115T113000Z
-DTEND:20261115T123000Z
-SUMMARY:Ужастики
-LOCATION:Сигнал\, Леонова 22\, Калининград
-DESCRIPTION:Динамичная настольная игра\, где у
- частники примеряют роль одного из двадц
- ати оживших кино-кошмаров. Цель - напугат
- ь как можно больше зрителей. Мастер игры 
- - Иван. Мероприятие проходит в рамках Дня
-  Сумерек 2.\nhttps://t.me/signalkld/12442
-URL:https://t.me/signalkld/12442
-END:VEVENT
-BEGIN:VEVENT
-UID:668390815e2c241b61a2@signal-schedule
-DTSTAMP:20261122T143924Z
-DTSTART:20261115T113000Z
-DTEND:20261115T143000Z
-SUMMARY:Ярость Дракулы
-LOCATION:Сигнал\, Леонова 22\, Калининград
-DESCRIPTION:Настольная игра\, где охотники во г
- лаве с Ван Хельсингом противостоят граф
- у Дракуле. Участникам предстоит испытат
- ь на себе всю ярость древнего зла. Мастер
-  игры - Хэсу. Мероприятие проходит в рамк
- ах Дня Сумерек 2.\nhttps://t.me/signalkld/12460
-URL:https://t.me/signalkld/12460
-END:VEVENT
-BEGIN:VEVENT
-UID:3ea58f23f967ac781e7e@signal-schedule
-DTSTAMP:20261122T143924Z
-DTSTART:20261115T113000Z
-DTEND:20261115T123000Z
-SUMMARY:Пьющие ночь (VTM-5)
-LOCATION:Сигнал\, Леонова 22\, Калининград
-DESCRIPTION:Ролевая настольная игра по систем
- е VTM-5 в жанре триллер-расследование. Игро
- кам предстоит вернуть похищенную собств
- енность Камарильи за одну ночь. Мастер и
- гры - Арчи\, персонажи прегены\, количеств
- о игроков ограничено до 5 человек.\nhttps://t.m
- e/signalkld/12476
-URL:https://t.me/signalkld/12476
-END:VEVENT
-BEGIN:VEVENT
-UID:ef2eda16fb7df7e5fd98@signal-schedule
-DTSTAMP:20261122T143924Z
-DTSTART:20261115T113000Z
-DTEND:20261115T123000Z
-SUMMARY:Мастер-класс «Нити судьбы»
-LOCATION:Сигнал\, Леонова 22\, Калининград
-DESCRIPTION:Мастер-класс по плетению браслето
- в-шамбала\, вдохновленный сагой «Сумерки
- ». Участники смогут выбрать цвета и буси
- ны\, освоить технику плетения и создать с
- вой оберег. Ведущая - Настасья.\nhttps://t.me/sign
- alkld/12499
-URL:https://t.me/signalkld/12499
-END:VEVENT
-BEGIN:VEVENT
-UID:025136e99f24ae402226@signal-schedule
-DTSTAMP:20261122T143924Z
-DTSTART:20261116T170000Z
-DTEND:20261116T180000Z
-SUMMARY:«ПРОСТО ПОГОДА» или МИГРЕНЬ?
-LOCATION:Сигнал\, Леонова 22\, Калининград
-DESCRIPTION:Встреча с неврологом-цефалгологом
-  Алёной Непомилуевой о головной боли. Об
- судим отличия мигрени от обычной боли\, в
- лияние стресса\, помощь подросткам и ког
- да стоит обратиться к врачу. Продолжител
- ьность 1\,5 часа.\nhttps://t.me/signalkld/12487
-URL:https://t.me/signalkld/12487
-END:VEVENT
-BEGIN:VEVENT
-UID:eba24150232a9e696765@signal-schedule
-DTSTAMP:20261122T143924Z
-DTSTART:20261118T170000Z
-DTEND:20261118T180000Z
-SUMMARY:Концерт на хэндпане Натальи Кузнецо
- вой
-LOCATION:Сигнал\, Леонова 22\, Калининград
-DESCRIPTION:Концерт преподавателя по хангу На
- тальи Кузнецовой. Часть гонорара будет н
- аправлена подопечным центра помощи живо
- тным «Биосфера Балтики».\nhttps://t.me/signalkld/1240
- 4
-URL:https://t.me/signalkld/12404
-END:VEVENT
-BEGIN:VEVENT
-UID:eb8ee5ee512cbc6dc5ab@signal-schedule
-DTSTAMP:20261122T143924Z
-DTSTART:20261118T170000Z
-DTEND:20261118T180000Z
-SUMMARY:Книжный клуб «Коллективное Сознател
- ьное»
-LOCATION:Башня\, Горького 116\, Калининград
-DESCRIPTION:Встреча книжного клуба для обсужд
- ения популярной психологии. Читаем и раз
- бираем бестселлер Андрея Курпатова «Кра
- сная таблетка» (часть 1). Формат: обсужден
- ие прочитанной главы\, анализ идей автор
- а.\nhttps://t.me/signalkld/12488
-URL:https://t.me/signalkld/12488
-END:VEVENT
-BEGIN:VEVENT
-UID:3462330ecb1961725f14@signal-schedule
-DTSTAMP:20261122T143924Z
-DTSTART:20261118T170000Z
-DTEND:20261118T180000Z
-SUMMARY:Сонг.Клуб
-LOCATION:Башня\, Горького 116\, Калининград
-DESCRIPTION:Музыкальный круг для прослушивани
- я набросков\, готовых песен\, сведений и м
- астерингов участников. Цель встречи - по
- лучить обратную связь и советы по улучше
- нию материала в дружеской атмосфере.\nhttps
- ://t.me/signalkld/12506
-URL:https://t.me/signalkld/12506
-END:VEVENT
-BEGIN:VEVENT
 UID:f48bbc5a6522e8366466@signal-schedule
-DTSTAMP:20261122T143924Z
+DTSTAMP:20261126T083128Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Выставка «Путешествие по книжным по
@@ -218,21 +25,21 @@ URL:https://t.me/signalkld/12523
 END:VEVENT
 BEGIN:VEVENT
 UID:e1979bff72929b1d0ed8@signal-schedule
-DTSTAMP:20261122T143924Z
+DTSTAMP:20261126T083128Z
 DTSTART:20261119T163000Z
 DTEND:20261119T173000Z
 SUMMARY:Презентация книги Андрея Ренскова
 LOCATION:Сигнал\, Леонова 22\, Калининград
-DESCRIPTION:Встреча с автором Андреем Ренсков
- ым\, посвященная выходу его новой книги в
-  издательстве «Пальмира». Участники смо
- гут пообщаться с писателем\, задать вопр
- осы и получить автограф.\nhttps://t.me/signalkld/12376
-URL:https://t.me/signalkld/12376
+DESCRIPTION:Презентация новой книги Андрея Ре
+ нскова\, выпущенной издательством «Паль
+ мира». На встрече можно пообщаться с авт
+ ором\, задать вопросы и получить автогра
+ ф.\nhttps://t.me/signalkld/12516
+URL:https://t.me/signalkld/12516
 END:VEVENT
 BEGIN:VEVENT
 UID:f447eaa0e0ce09c4545c@signal-schedule
-DTSTAMP:20261122T143924Z
+DTSTAMP:20261126T083128Z
 DTSTART:20261120T170000Z
 DTEND:20261120T180000Z
 SUMMARY:Два мира одной музыки
@@ -247,7 +54,7 @@ URL:https://t.me/signalkld/12495
 END:VEVENT
 BEGIN:VEVENT
 UID:8e25b1119d1f6764f52e@signal-schedule
-DTSTAMP:20261122T143924Z
+DTSTAMP:20261126T083128Z
 DTSTART:20261121T090000Z
 DTEND:20261121T100000Z
 SUMMARY:Каппинг «Знакомство с кофе»
@@ -261,7 +68,7 @@ URL:https://t.me/signalkld/12517
 END:VEVENT
 BEGIN:VEVENT
 UID:bd306013018e7a396b4f@signal-schedule
-DTSTAMP:20261122T143924Z
+DTSTAMP:20261126T083128Z
 DTSTART:20261121T110000Z
 DTEND:20261121T120000Z
 SUMMARY:English Cafe
@@ -275,7 +82,7 @@ URL:https://t.me/signalkld/12519
 END:VEVENT
 BEGIN:VEVENT
 UID:6137ea1cf7f7f9e33c5c@signal-schedule
-DTSTAMP:20261122T143924Z
+DTSTAMP:20261126T083128Z
 DTSTART:20261121T180000Z
 DTEND:20261121T190000Z
 SUMMARY:Крип/Крип 2
@@ -289,7 +96,7 @@ URL:https://t.me/signalkld/12513
 END:VEVENT
 BEGIN:VEVENT
 UID:0bd7497ea486fcb41bf3@signal-schedule
-DTSTAMP:20261122T143924Z
+DTSTAMP:20261126T083128Z
 DTSTART:20261122T090000Z
 DTEND:20261122T100000Z
 SUMMARY:Каппинг «Спешелти-кофе»
@@ -302,7 +109,7 @@ URL:https://t.me/signalkld/12517
 END:VEVENT
 BEGIN:VEVENT
 UID:02c93f18e8b78495ab21@signal-schedule
-DTSTAMP:20261122T143924Z
+DTSTAMP:20261126T083128Z
 DTSTART:20261122T103000Z
 DTEND:20261122T113000Z
 SUMMARY:Разговорный клуб испанского
@@ -318,7 +125,7 @@ URL:https://t.me/signalkld/12524
 END:VEVENT
 BEGIN:VEVENT
 UID:ab1a2b16fa1ee019fab1@signal-schedule
-DTSTAMP:20261122T143924Z
+DTSTAMP:20261126T083128Z
 DTSTART:20261122T160000Z
 DTEND:20261122T170000Z
 SUMMARY:Встреча книжного клуба с писателем Д
@@ -335,7 +142,7 @@ URL:https://t.me/signalkld/12533
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbd259df724ea0e2ef8@signal-schedule
-DTSTAMP:20261122T143924Z
+DTSTAMP:20261126T083128Z
 DTSTART:20261123T160000Z
 DTEND:20261123T170000Z
 SUMMARY:Тарковский. «Ностальгия»
@@ -349,8 +156,37 @@ DESCRIPTION:Просмотр и обсуждение фильма Андр
 URL:https://t.me/signalkld/12518
 END:VEVENT
 BEGIN:VEVENT
+UID:f14bbcfb26afa7148b3d@signal-schedule
+DTSTAMP:20261126T083128Z
+DTSTART:20261123T160000Z
+DTEND:20261123T170000Z
+SUMMARY:Встреча по кинематографу Андрея Тар
+ ковского: «Ностальгия»
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Встреча\, посвященная творчеству А
+ ндрея Тарковского и обсуждению его филь
+ ма «Ностальгия». Формат предполагает со
+ вместный просмотр и дискуссию.\nhttps://t.me/sig
+ nalkld/12543
+URL:https://t.me/signalkld/12543
+END:VEVENT
+BEGIN:VEVENT
+UID:3ed4d7691e688a281ba9@signal-schedule
+DTSTAMP:20261126T083128Z
+DTSTART:20261125T170000Z
+DTEND:20261125T180000Z
+SUMMARY:Хилинг-джем
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Практика исследования звука как ж
+ ивого материала через голос\, дыхание\, т
+ ело и инструменты. Участникам предлагае
+ тся принести свои инструменты и сосредо
+ точиться на слушании.\nhttps://t.me/signalkld/12569
+URL:https://t.me/signalkld/12569
+END:VEVENT
+BEGIN:VEVENT
 UID:b329b2b138636e7f7ab5@signal-schedule
-DTSTAMP:20261122T143924Z
+DTSTAMP:20261126T083128Z
 DTSTART:20261126T170000Z
 DTEND:20261126T180000Z
 SUMMARY:Книжный клуб VÄRMA
@@ -363,7 +199,7 @@ URL:https://t.me/signalkld/12503
 END:VEVENT
 BEGIN:VEVENT
 UID:cd35fa8c672850e6904e@signal-schedule
-DTSTAMP:20261122T143924Z
+DTSTAMP:20261126T083128Z
 DTSTART:20261126T170000Z
 DTEND:20261126T180000Z
 SUMMARY:Лекция Кристины Матвиенко «Больше ч
@@ -381,8 +217,91 @@ DESCRIPTION:Театровед Кристина Матвиенко расс
 URL:https://t.me/signalkld/12512
 END:VEVENT
 BEGIN:VEVENT
+UID:2d0a045feaacf8d748b5@signal-schedule
+DTSTAMP:20261126T083128Z
+DTSTART:20261126T170000Z
+DTEND:20261126T180000Z
+SUMMARY:Обсуждение книги Питера Хёга «Твоим
+ и глазами»
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Онлайн-встреча\, посвященная обсуж
+ дению книги Питера Хёга «Твоими глазами
+ ». Участники делятся впечатлениями и ана
+ лизируют произведение.\nhttps://t.me/signalkld/12543
+URL:https://t.me/signalkld/12543
+END:VEVENT
+BEGIN:VEVENT
+UID:ff2eef8ae3df5346875d@signal-schedule
+DTSTAMP:20261126T083128Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Читки пьес
+LOCATION:Башня\, Горького 116\, Калининград
+DESCRIPTION:Творческая лаборатория\, где участ
+ ники читают пьесы по ролям. Формат включ
+ ает жребий\, читку текста и последующий р
+ азбор эмоций и смыслов под руководством 
+ Андрея Ренскова.\nhttps://t.me/signalkld/12576
+URL:https://t.me/signalkld/12576
+END:VEVENT
+BEGIN:VEVENT
+UID:1bc9071803e20058905c@signal-schedule
+DTSTAMP:20261126T083128Z
+DTSTART:20261127T183000Z
+DTEND:20261127T193000Z
+SUMMARY:Кинопоказ «Варвар»
+LOCATION:Башня\, Горького 116\, Калининград
+DESCRIPTION:Показ хоррор-триллера «Варвар» (2022
+ ) режиссера Зака Креггера. Фильм демонст
+ рируется на языке оригинала с русскими с
+ убтитрами.\nhttps://t.me/signalkld/12567
+URL:https://t.me/signalkld/12567
+END:VEVENT
+BEGIN:VEVENT
+UID:2591b8639bf8fab7c1b5@signal-schedule
+DTSTAMP:20261126T083128Z
+DTSTART:20261128T090000Z
+DTEND:20261128T110000Z
+SUMMARY:English Expeditions: FINE ARTS
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Встреча в рамках цикла English Expeditions\,
+  посвященная теме FINE ARTS. Участников ждет 
+ практика разговорного английского\, обс
+ уждение техник и стилей искусства с носи
+ телями языка.\nhttps://t.me/signalkld/12547
+URL:https://t.me/signalkld/12547
+END:VEVENT
+BEGIN:VEVENT
+UID:f4bd8ac7027aa4892fbf@signal-schedule
+DTSTAMP:20261126T083128Z
+DTSTART:20261128T110000Z
+DTEND:20261128T120000Z
+SUMMARY:English Cafe: История Голливуда
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Встреча разговорного клуба\, посвя
+ щенная истории Голливуда\, немому кино и 
+ Кодексу Хейса. Участники будут обсуждат
+ ь кино\, играть в тематические игры и пра
+ ктиковать английский язык.\nhttps://t.me/signalkld/
+ 12574
+URL:https://t.me/signalkld/12574
+END:VEVENT
+BEGIN:VEVENT
+UID:18c22149b6c0e9c4f265@signal-schedule
+DTSTAMP:20261126T083128Z
+DTSTART:20261128T180000Z
+DTEND:20261128T190000Z
+SUMMARY:Кинопоказ «Обитель зла»
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Показ хоррор-фантастики «Обитель 
+ зла» (2026) режиссера Зака Креггера. Фильм 
+ демонстрируется на языке оригинала с ру
+ сскими субтитрами.\nhttps://t.me/signalkld/12567
+URL:https://t.me/signalkld/12567
+END:VEVENT
+BEGIN:VEVENT
 UID:d3d58cf4aaa1e1677ed7@signal-schedule
-DTSTAMP:20261122T143924Z
+DTSTAMP:20261126T083128Z
 DTSTART:20261203T170000Z
 DTEND:20261203T180000Z
 SUMMARY:Спектакль по новеллам Поля Фурнеля
@@ -396,8 +315,52 @@ DESCRIPTION:Спектакль по сборнику новелл фран
 URL:https://t.me/signalkld/12520
 END:VEVENT
 BEGIN:VEVENT
+UID:3c104a3efbeabb841618@signal-schedule
+DTSTAMP:20261126T083128Z
+DTSTART:20261203T170000Z
+DTEND:20261203T180000Z
+SUMMARY:Спектакль «Маленькие девочки дышат 
+ тем же воздухом\, что и мы»
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Спектакль о женских историях\, вст
+ речах и воспоминаниях. На сцене выступаю
+ т участницы городского театрального кру
+ жка под руководством Катерины Лучниково
+ й.\nhttps://t.me/signalkld/12566
+URL:https://t.me/signalkld/12566
+END:VEVENT
+BEGIN:VEVENT
+UID:1ece85291880b07bdce2@signal-schedule
+DTSTAMP:20261126T083128Z
+DTSTART:20261206T123000Z
+DTEND:20261206T133000Z
+SUMMARY:Парфюмерный практикум
+LOCATION:Башня\, Горького 116\, Калининград
+DESCRIPTION:Мастер-класс по созданию уникальн
+ ого зимнего аромата под руководством па
+ рфюмера Анастасии. Участники познакомят
+ ся с сырьем\, научатся смешивать компоне
+ нты и создадут свой парфюм во флаконе 3 м
+ л.\nhttps://t.me/signalkld/12571
+URL:https://t.me/signalkld/12571
+END:VEVENT
+BEGIN:VEVENT
+UID:bd1f3394b7939b9827eb@signal-schedule
+DTSTAMP:20261126T083128Z
+DTSTART:20261207T170000Z
+DTEND:20261207T180000Z
+SUMMARY:ДЕЛАЕМ СЕБЕ ПОДАРОК
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Встреча клуба с психологом Милой Д
+ ружининой. Участники играют в психологи
+ ческую настольную игру «Хочу\, могу\, поп
+ робую!» для поиска ресурсов и навыков дл
+ я улучшения жизни.\nhttps://t.me/signalkld/12570
+URL:https://t.me/signalkld/12570
+END:VEVENT
+BEGIN:VEVENT
 UID:56d5d1e759e6b042286f@signal-schedule
-DTSTAMP:20261122T143924Z
+DTSTAMP:20261126T083128Z
 DTSTART:20261209T080000Z
 DTEND:20261209T090000Z
 SUMMARY:Школа Проводничества «Гений места»
@@ -413,7 +376,7 @@ URL:https://t.me/signalkld/12521
 END:VEVENT
 BEGIN:VEVENT
 UID:83be8c18c75316d56a86@signal-schedule
-DTSTAMP:20261122T143924Z
+DTSTAMP:20261126T083128Z
 DTSTART:20261210T080000Z
 DTEND:20261210T090000Z
 SUMMARY:Школа Проводничества «Гений места»
@@ -429,7 +392,7 @@ URL:https://t.me/signalkld/12521
 END:VEVENT
 BEGIN:VEVENT
 UID:fba077bd4e7399cf3f27@signal-schedule
-DTSTAMP:20261122T143924Z
+DTSTAMP:20261126T083128Z
 DTSTART:20261210T170000Z
 DTEND:20261210T180000Z
 SUMMARY:Спектакль по новеллам Поля Фурнеля
@@ -443,8 +406,23 @@ DESCRIPTION:Спектакль по сборнику новелл фран
 URL:https://t.me/signalkld/12520
 END:VEVENT
 BEGIN:VEVENT
+UID:feb71ba1086f4e362604@signal-schedule
+DTSTAMP:20261126T083128Z
+DTSTART:20261210T170000Z
+DTEND:20261210T180000Z
+SUMMARY:Спектакль «Маленькие девочки дышат 
+ тем же воздухом\, что и мы»
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Спектакль о женских историях\, вст
+ речах и воспоминаниях. На сцене выступаю
+ т участницы городского театрального кру
+ жка под руководством Катерины Лучниково
+ й.\nhttps://t.me/signalkld/12566
+URL:https://t.me/signalkld/12566
+END:VEVENT
+BEGIN:VEVENT
 UID:0caf7be63f1dde32939b@signal-schedule
-DTSTAMP:20261122T143924Z
+DTSTAMP:20261126T083128Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Выставка-читка «Тигр в комнате»
@@ -459,8 +437,21 @@ DESCRIPTION:Встреча литературы и визуального
 URL:https://t.me/signalkld/12492
 END:VEVENT
 BEGIN:VEVENT
+UID:f6838f4252534dbd84a4@signal-schedule
+DTSTAMP:20261126T083128Z
+DTSTART:20261221T170000Z
+DTEND:20261221T180000Z
+SUMMARY:НОВОГОДНЯЯ ВЕЧЕРИНКА!
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Праздничная встреча клуба с играм
+ и\, общением и обменом подарками. Приглаш
+ аются как постоянные участники\, так и но
+ вички.\nhttps://t.me/signalkld/12570
+URL:https://t.me/signalkld/12570
+END:VEVENT
+BEGIN:VEVENT
 UID:181e570b2012d7d2545b@signal-schedule
-DTSTAMP:20261122T143924Z
+DTSTAMP:20261126T083128Z
 DTSTART:20261226T140000Z
 DTEND:20261226T150000Z
 SUMMARY:Гаражка контрабандистов
