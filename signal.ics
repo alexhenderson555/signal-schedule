@@ -8,36 +8,6 @@ X-WR-TIMEZONE:Europe/Kaliningrad
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:f48bbc5a6522e8366466@signal-schedule
-DTSTAMP:20261126T083128Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:Выставка «Путешествие по книжным по
- лкам»
-LOCATION:Башня\, Горького 116\, Калининград
-DESCRIPTION:Выставка фотографий урбаниста Свя
- та Мурунова\, посвященная книжным полкам
-  в разных городах. Экспозиция включает 38 
- снимков\, сделанных автором в разных лок
- ациях. Выставка проходит в арт-пространс
- тве Light на втором этаже.\nhttps://t.me/signalkld/12523
-URL:https://t.me/signalkld/12523
-END:VEVENT
-BEGIN:VEVENT
-UID:e1979bff72929b1d0ed8@signal-schedule
-DTSTAMP:20261126T083128Z
-DTSTART:20261119T163000Z
-DTEND:20261119T173000Z
-SUMMARY:Презентация книги Андрея Ренскова
-LOCATION:Сигнал\, Леонова 22\, Калининград
-DESCRIPTION:Презентация новой книги Андрея Ре
- нскова\, выпущенной издательством «Паль
- мира». На встрече можно пообщаться с авт
- ором\, задать вопросы и получить автогра
- ф.\nhttps://t.me/signalkld/12516
-URL:https://t.me/signalkld/12516
-END:VEVENT
-BEGIN:VEVENT
 UID:f447eaa0e0ce09c4545c@signal-schedule
 DTSTAMP:20261126T083128Z
 DTSTART:20261120T170000Z
