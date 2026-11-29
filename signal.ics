@@ -8,48 +8,6 @@ X-WR-TIMEZONE:Europe/Kaliningrad
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:8e25b1119d1f6764f52e@signal-schedule
-DTSTAMP:20261128T133045Z
-DTSTART:20261121T090000Z
-DTEND:20261121T100000Z
-SUMMARY:Каппинг «Знакомство с кофе»
-LOCATION:Башня\, Горького 116\, Калининград
-DESCRIPTION:Профессиональная дегустация кофе\
- , где участники изучают разное зерно\, об
- жарки и различия между образцами. Это тр
- енировка вкуса и обоняния для понимания 
- особенностей напитка.\nhttps://t.me/signalkld/12517
-URL:https://t.me/signalkld/12517
-END:VEVENT
-BEGIN:VEVENT
-UID:bd306013018e7a396b4f@signal-schedule
-DTSTAMP:20261128T133045Z
-DTSTART:20261121T110000Z
-DTEND:20261121T120000Z
-SUMMARY:English Cafe
-LOCATION:Сигнал\, Леонова 22\, Калининград
-DESCRIPTION:Встреча разговорного клуба\, посвя
- щенная изобретениям и первому полету на 
- воздушном шаре. Уровень владения языком 
- B1/B2\, в программе дебаты на тему Build or Break.\n
- https://t.me/signalkld/12519
-URL:https://t.me/signalkld/12519
-END:VEVENT
-BEGIN:VEVENT
-UID:6137ea1cf7f7f9e33c5c@signal-schedule
-DTSTAMP:20261128T133045Z
-DTSTART:20261121T180000Z
-DTEND:20261121T190000Z
-SUMMARY:Крип/Крип 2
-LOCATION:Башня\, Горького 116\, Калининград
-DESCRIPTION:Показ дилогии «Крип» и «Крип 2» в ж
- анре комедийного хоррора «найденная пле
- нка». Фильмы демонстрируются на языке ор
- игинала с русскими субтитрами. Ведущий - 
- Данил Я.\nhttps://t.me/signalkld/12513
-URL:https://t.me/signalkld/12513
-END:VEVENT
-BEGIN:VEVENT
 UID:0bd7497ea486fcb41bf3@signal-schedule
 DTSTAMP:20261128T133045Z
 DTSTART:20261122T090000Z
