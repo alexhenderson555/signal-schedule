@@ -8,38 +8,8 @@ X-WR-TIMEZONE:Europe/Kaliningrad
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:dfbd259df724ea0e2ef8@signal-schedule
-DTSTAMP:20261130T083220Z
-DTSTART:20261123T160000Z
-DTEND:20261123T170000Z
-SUMMARY:Тарковский. «Ностальгия»
-LOCATION:Сигнал\, Леонова 22\, Калининград
-DESCRIPTION:Просмотр и обсуждение фильма Андр
- ея Тарковского «Ностальгия». Встречу ве
- дет театральный режиссер и исследовател
- ь Светлана Курбатова\, которая поможет п
- роанализировать картину.\nhttps://t.me/signalkld/125
- 18
-URL:https://t.me/signalkld/12518
-END:VEVENT
-BEGIN:VEVENT
-UID:f14bbcfb26afa7148b3d@signal-schedule
-DTSTAMP:20261130T083220Z
-DTSTART:20261123T160000Z
-DTEND:20261123T170000Z
-SUMMARY:Встреча по кинематографу Андрея Тар
- ковского: «Ностальгия»
-LOCATION:Сигнал\, Леонова 22\, Калининград
-DESCRIPTION:Встреча\, посвященная творчеству А
- ндрея Тарковского и обсуждению его филь
- ма «Ностальгия». Формат предполагает со
- вместный просмотр и дискуссию.\nhttps://t.me/sig
- nalkld/12543
-URL:https://t.me/signalkld/12543
-END:VEVENT
-BEGIN:VEVENT
 UID:3ed4d7691e688a281ba9@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261125T170000Z
 DTEND:20261125T180000Z
 SUMMARY:Хилинг-джем
@@ -53,7 +23,7 @@ URL:https://t.me/signalkld/12569
 END:VEVENT
 BEGIN:VEVENT
 UID:b329b2b138636e7f7ab5@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261126T170000Z
 DTEND:20261126T180000Z
 SUMMARY:Книжный клуб VÄRMA
@@ -66,7 +36,7 @@ URL:https://t.me/signalkld/12503
 END:VEVENT
 BEGIN:VEVENT
 UID:cd35fa8c672850e6904e@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261126T170000Z
 DTEND:20261126T180000Z
 SUMMARY:Лекция Кристины Матвиенко «Больше ч
@@ -85,7 +55,7 @@ URL:https://t.me/signalkld/12512
 END:VEVENT
 BEGIN:VEVENT
 UID:2d0a045feaacf8d748b5@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261126T170000Z
 DTEND:20261126T180000Z
 SUMMARY:Обсуждение книги Питера Хёга «Твоим
@@ -99,7 +69,7 @@ URL:https://t.me/signalkld/12543
 END:VEVENT
 BEGIN:VEVENT
 UID:ff2eef8ae3df5346875d@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Читки пьес
@@ -113,7 +83,7 @@ URL:https://t.me/signalkld/12576
 END:VEVENT
 BEGIN:VEVENT
 UID:1bc9071803e20058905c@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261127T183000Z
 DTEND:20261127T193000Z
 SUMMARY:Кинопоказ «Варвар»
@@ -126,7 +96,7 @@ URL:https://t.me/signalkld/12567
 END:VEVENT
 BEGIN:VEVENT
 UID:2591b8639bf8fab7c1b5@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261128T090000Z
 DTEND:20261128T110000Z
 SUMMARY:English Expeditions: FINE ARTS
@@ -140,7 +110,7 @@ URL:https://t.me/signalkld/12547
 END:VEVENT
 BEGIN:VEVENT
 UID:f4bd8ac7027aa4892fbf@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261128T110000Z
 DTEND:20261128T120000Z
 SUMMARY:English Cafe: История Голливуда
@@ -155,7 +125,7 @@ URL:https://t.me/signalkld/12574
 END:VEVENT
 BEGIN:VEVENT
 UID:18c22149b6c0e9c4f265@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261128T180000Z
 DTEND:20261128T190000Z
 SUMMARY:Кинопоказ «Обитель зла»
@@ -168,7 +138,7 @@ URL:https://t.me/signalkld/12567
 END:VEVENT
 BEGIN:VEVENT
 UID:8f9b49d2f4fd7a89a65c@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261128T180000Z
 DTEND:20261128T190000Z
 SUMMARY:Обитель зла | Resident Evil
@@ -183,7 +153,7 @@ URL:https://t.me/signalkld/12590
 END:VEVENT
 BEGIN:VEVENT
 UID:4c89caee787af1350254@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261129T110000Z
 DTEND:20261129T120000Z
 SUMMARY:День Всех Игр (ДВИ)
@@ -197,7 +167,7 @@ URL:https://t.me/signalkld/12584
 END:VEVENT
 BEGIN:VEVENT
 UID:3405d1afe9f108036ffc@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:загрех в ТОК 3
@@ -213,7 +183,7 @@ URL:https://t.me/signalkld/12594
 END:VEVENT
 BEGIN:VEVENT
 UID:d3d58cf4aaa1e1677ed7@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261203T170000Z
 DTEND:20261203T180000Z
 SUMMARY:Спектакль по новеллам Поля Фурнеля
@@ -228,7 +198,7 @@ URL:https://t.me/signalkld/12520
 END:VEVENT
 BEGIN:VEVENT
 UID:3c104a3efbeabb841618@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261203T170000Z
 DTEND:20261203T180000Z
 SUMMARY:Спектакль «Маленькие девочки дышат 
@@ -243,7 +213,7 @@ URL:https://t.me/signalkld/12566
 END:VEVENT
 BEGIN:VEVENT
 UID:ef06cfb4ddb7f908c642@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261203T170000Z
 DTEND:20261203T180000Z
 SUMMARY:Death Cafe
@@ -257,8 +227,23 @@ DESCRIPTION:Встреча международного движения De
 URL:https://t.me/signalkld/12585
 END:VEVENT
 BEGIN:VEVENT
+UID:6acdcf144f530704cc19@signal-schedule
+DTSTAMP:20261201T184731Z
+DTSTART:20261205T173000Z
+DTEND:20261205T183000Z
+SUMMARY:Забавные игры
+LOCATION:Башня\, Горького 116\, Калининград
+DESCRIPTION:Показ фильма «Забавные игры» (1997) р
+ ежиссера Михаэля Ханеке в рамках кинокл
+ уба westside movieclub. Триллер о психопатах\, взя
+ вших в заложники семью. Фильм демонстрир
+ уется на языке оригинала с русскими субт
+ итрами.\nhttps://t.me/signalkld/12602
+URL:https://t.me/signalkld/12602
+END:VEVENT
+BEGIN:VEVENT
 UID:1ece85291880b07bdce2@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261206T123000Z
 DTEND:20261206T133000Z
 SUMMARY:Парфюмерный практикум
@@ -273,7 +258,7 @@ URL:https://t.me/signalkld/12571
 END:VEVENT
 BEGIN:VEVENT
 UID:bd1f3394b7939b9827eb@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261207T170000Z
 DTEND:20261207T180000Z
 SUMMARY:ДЕЛАЕМ СЕБЕ ПОДАРОК
@@ -286,8 +271,23 @@ DESCRIPTION:Встреча клуба с психологом Милой Д
 URL:https://t.me/signalkld/12570
 END:VEVENT
 BEGIN:VEVENT
+UID:bc073ac1fa641b94f58e@signal-schedule
+DTSTAMP:20261201T184731Z
+DTSTART:20261207T170000Z
+DTEND:20261207T180000Z
+SUMMARY:Хочу\, могу\, попробую!
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Психологическая настольная игра\, 
+ направленная на поиск способов сделать 
+ семейную жизнь комфортнее. Ведущая - сем
+ ейный психолог Мила Дружинина. Участник
+ и смогут выбрать навыки для развития и с
+ пособы их внедрения.\nhttps://t.me/signalkld/12599
+URL:https://t.me/signalkld/12599
+END:VEVENT
+BEGIN:VEVENT
 UID:56d5d1e759e6b042286f@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261209T080000Z
 DTEND:20261209T090000Z
 SUMMARY:Школа Проводничества «Гений места»
@@ -303,7 +303,7 @@ URL:https://t.me/signalkld/12521
 END:VEVENT
 BEGIN:VEVENT
 UID:83be8c18c75316d56a86@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261210T080000Z
 DTEND:20261210T090000Z
 SUMMARY:Школа Проводничества «Гений места»
@@ -319,7 +319,7 @@ URL:https://t.me/signalkld/12521
 END:VEVENT
 BEGIN:VEVENT
 UID:fba077bd4e7399cf3f27@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261210T170000Z
 DTEND:20261210T180000Z
 SUMMARY:Спектакль по новеллам Поля Фурнеля
@@ -334,7 +334,7 @@ URL:https://t.me/signalkld/12520
 END:VEVENT
 BEGIN:VEVENT
 UID:feb71ba1086f4e362604@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261210T170000Z
 DTEND:20261210T180000Z
 SUMMARY:Спектакль «Маленькие девочки дышат 
@@ -348,8 +348,24 @@ DESCRIPTION:Спектакль о женских историях\, вст
 URL:https://t.me/signalkld/12566
 END:VEVENT
 BEGIN:VEVENT
+UID:fcd270e149c3e9899881@signal-schedule
+DTSTAMP:20261201T184731Z
+DTSTART:20261210T170000Z
+DTEND:20261210T180000Z
+SUMMARY:Польское кино XXI века - преодоление г
+ раниц
+LOCATION:Башня\, Горького 116\, Калининград
+DESCRIPTION:Лекция киноведа Дениса Вирена о ра
+ звитии польского кинематографа за после
+ дние двадцать лет. Обсуждение жанровых г
+ ибридов\, острых тем и соединения истори
+ и с современностью на примере известных 
+ фильмов.\nhttps://t.me/signalkld/12600
+URL:https://t.me/signalkld/12600
+END:VEVENT
+BEGIN:VEVENT
 UID:0caf7be63f1dde32939b@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Выставка-читка «Тигр в комнате»
@@ -365,7 +381,7 @@ URL:https://t.me/signalkld/12492
 END:VEVENT
 BEGIN:VEVENT
 UID:48d63e2f63115c95c52a@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261219T100000Z
 DTEND:20261219T110000Z
 SUMMARY:Предновогодний виниловый маркет
@@ -379,7 +395,7 @@ URL:https://t.me/signalkld/12587
 END:VEVENT
 BEGIN:VEVENT
 UID:f6838f4252534dbd84a4@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261221T170000Z
 DTEND:20261221T180000Z
 SUMMARY:НОВОГОДНЯЯ ВЕЧЕРИНКА!
@@ -392,7 +408,7 @@ URL:https://t.me/signalkld/12570
 END:VEVENT
 BEGIN:VEVENT
 UID:181e570b2012d7d2545b@signal-schedule
-DTSTAMP:20261130T083220Z
+DTSTAMP:20261201T184731Z
 DTSTART:20261226T140000Z
 DTEND:20261226T150000Z
 SUMMARY:Гаражка контрабандистов
