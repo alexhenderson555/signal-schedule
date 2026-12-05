@@ -8,65 +8,8 @@ X-WR-TIMEZONE:Europe/Kaliningrad
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:2591b8639bf8fab7c1b5@signal-schedule
-DTSTAMP:20261204T201152Z
-DTSTART:20261128T090000Z
-DTEND:20261128T110000Z
-SUMMARY:English Expeditions: FINE ARTS
-LOCATION:Сигнал\, Леонова 22\, Калининград
-DESCRIPTION:Встреча в рамках цикла English Expeditions\,
-  посвященная теме FINE ARTS. Участников ждет 
- практика разговорного английского\, обс
- уждение техник и стилей искусства с носи
- телями языка.\nhttps://t.me/signalkld/12547
-URL:https://t.me/signalkld/12547
-END:VEVENT
-BEGIN:VEVENT
-UID:f4bd8ac7027aa4892fbf@signal-schedule
-DTSTAMP:20261204T201152Z
-DTSTART:20261128T110000Z
-DTEND:20261128T120000Z
-SUMMARY:English Cafe: История Голливуда
-LOCATION:Сигнал\, Леонова 22\, Калининград
-DESCRIPTION:Встреча разговорного клуба\, посвя
- щенная истории Голливуда\, немому кино и 
- Кодексу Хейса. Участники будут обсуждат
- ь кино\, играть в тематические игры и пра
- ктиковать английский язык.\nhttps://t.me/signalkld/
- 12574
-URL:https://t.me/signalkld/12574
-END:VEVENT
-BEGIN:VEVENT
-UID:18c22149b6c0e9c4f265@signal-schedule
-DTSTAMP:20261204T201152Z
-DTSTART:20261128T180000Z
-DTEND:20261128T190000Z
-SUMMARY:Кинопоказ «Обитель зла»
-LOCATION:Сигнал\, Леонова 22\, Калининград
-DESCRIPTION:Показ хоррор-фантастики «Обитель 
- зла» (2026) режиссера Зака Креггера. Фильм 
- демонстрируется на языке оригинала с ру
- сскими субтитрами.\nhttps://t.me/signalkld/12567
-URL:https://t.me/signalkld/12567
-END:VEVENT
-BEGIN:VEVENT
-UID:8f9b49d2f4fd7a89a65c@signal-schedule
-DTSTAMP:20261204T201152Z
-DTSTART:20261128T180000Z
-DTEND:20261128T190000Z
-SUMMARY:Обитель зла | Resident Evil
-LOCATION:Сигнал\, Леонова 22\, Калининград
-DESCRIPTION:Показ фильма «Обитель зла» в рамка
- х киноклуба westside movieclub. История о медицин
- ском курьере Брайане\, оказавшемся в цен
- тре биологической катастрофы. Фильм дем
- онстрируется на языке оригинала с русск
- ими субтитрами.\nhttps://t.me/signalkld/12590
-URL:https://t.me/signalkld/12590
-END:VEVENT
-BEGIN:VEVENT
 UID:4c89caee787af1350254@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261129T110000Z
 DTEND:20261129T120000Z
 SUMMARY:День Всех Игр (ДВИ)
@@ -80,7 +23,7 @@ URL:https://t.me/signalkld/12584
 END:VEVENT
 BEGIN:VEVENT
 UID:3405d1afe9f108036ffc@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:загрех в ТОК 3
@@ -96,7 +39,7 @@ URL:https://t.me/signalkld/12594
 END:VEVENT
 BEGIN:VEVENT
 UID:d3d58cf4aaa1e1677ed7@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261203T170000Z
 DTEND:20261203T180000Z
 SUMMARY:Спектакль по новеллам Поля Фурнеля
@@ -111,7 +54,7 @@ URL:https://t.me/signalkld/12520
 END:VEVENT
 BEGIN:VEVENT
 UID:3c104a3efbeabb841618@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261203T170000Z
 DTEND:20261203T180000Z
 SUMMARY:Спектакль «Маленькие девочки дышат 
@@ -126,7 +69,7 @@ URL:https://t.me/signalkld/12566
 END:VEVENT
 BEGIN:VEVENT
 UID:ef06cfb4ddb7f908c642@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261203T170000Z
 DTEND:20261203T180000Z
 SUMMARY:Death Cafe
@@ -141,7 +84,7 @@ URL:https://t.me/signalkld/12585
 END:VEVENT
 BEGIN:VEVENT
 UID:291c618d4fdfd7a5de35@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261205T110000Z
 DTEND:20261205T120000Z
 SUMMARY:English Café: Nature Is Weird!
@@ -157,7 +100,7 @@ URL:https://t.me/signalkld/12605
 END:VEVENT
 BEGIN:VEVENT
 UID:6acdcf144f530704cc19@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261205T173000Z
 DTEND:20261205T183000Z
 SUMMARY:Забавные игры
@@ -172,7 +115,7 @@ URL:https://t.me/signalkld/12602
 END:VEVENT
 BEGIN:VEVENT
 UID:1ece85291880b07bdce2@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261206T123000Z
 DTEND:20261206T133000Z
 SUMMARY:Парфюмерный практикум
@@ -187,7 +130,7 @@ URL:https://t.me/signalkld/12571
 END:VEVENT
 BEGIN:VEVENT
 UID:62ac381492fac841e53f@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261206T170000Z
 DTEND:20261206T180000Z
 SUMMARY:Киноклуб «За кадром»: «Каток и скрип
@@ -202,8 +145,24 @@ DESCRIPTION:Первая встреча киноклуба с просмо
 URL:https://t.me/signalkld/12612
 END:VEVENT
 BEGIN:VEVENT
+UID:fcc896d0e6494a87c3a1@signal-schedule
+DTSTAMP:20261205T181909Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:English Expeditions: FINE ARTS
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Встреча разговорного клуба англий
+ ского языка\, посвященная теме изобразит
+ ельного искусства. Участников ждет инди
+ видуальное погружение в тему\, практика 
+ разговорного английского и обсуждение н
+ юансов лексики с преподавателями Наталь
+ ей и Вероникой.\nhttps://t.me/signalkld/12622
+URL:https://t.me/signalkld/12622
+END:VEVENT
+BEGIN:VEVENT
 UID:bd1f3394b7939b9827eb@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261207T170000Z
 DTEND:20261207T180000Z
 SUMMARY:ДЕЛАЕМ СЕБЕ ПОДАРОК
@@ -217,7 +176,7 @@ URL:https://t.me/signalkld/12570
 END:VEVENT
 BEGIN:VEVENT
 UID:bc073ac1fa641b94f58e@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261207T170000Z
 DTEND:20261207T180000Z
 SUMMARY:Хочу\, могу\, попробую!
@@ -232,7 +191,7 @@ URL:https://t.me/signalkld/12599
 END:VEVENT
 BEGIN:VEVENT
 UID:79a0844d2bf703645c0c@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261208T140000Z
 DTEND:20261208T150000Z
 SUMMARY:Мастерская новогоднего декора
@@ -247,7 +206,7 @@ URL:https://t.me/signalkld/12611
 END:VEVENT
 BEGIN:VEVENT
 UID:91bdae7590f043548ee7@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261208T163000Z
 DTEND:20261208T173000Z
 SUMMARY:Кофейная лекция
@@ -261,7 +220,7 @@ URL:https://t.me/signalkld/12614
 END:VEVENT
 BEGIN:VEVENT
 UID:56d5d1e759e6b042286f@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261209T080000Z
 DTEND:20261209T090000Z
 SUMMARY:Школа Проводничества «Гений места»
@@ -277,7 +236,7 @@ URL:https://t.me/signalkld/12521
 END:VEVENT
 BEGIN:VEVENT
 UID:70e6439fcbfe4cadd0da@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261209T160000Z
 DTEND:20261209T170000Z
 SUMMARY:Публичная дискуссия о метамодерне
@@ -293,7 +252,7 @@ URL:https://t.me/signalkld/12618
 END:VEVENT
 BEGIN:VEVENT
 UID:83be8c18c75316d56a86@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261210T080000Z
 DTEND:20261210T090000Z
 SUMMARY:Школа Проводничества «Гений места»
@@ -309,7 +268,7 @@ URL:https://t.me/signalkld/12521
 END:VEVENT
 BEGIN:VEVENT
 UID:fba077bd4e7399cf3f27@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261210T170000Z
 DTEND:20261210T180000Z
 SUMMARY:Спектакль по новеллам Поля Фурнеля
@@ -324,7 +283,7 @@ URL:https://t.me/signalkld/12520
 END:VEVENT
 BEGIN:VEVENT
 UID:feb71ba1086f4e362604@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261210T170000Z
 DTEND:20261210T180000Z
 SUMMARY:Спектакль «Маленькие девочки дышат 
@@ -339,7 +298,7 @@ URL:https://t.me/signalkld/12566
 END:VEVENT
 BEGIN:VEVENT
 UID:fcd270e149c3e9899881@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261210T170000Z
 DTEND:20261210T180000Z
 SUMMARY:Польское кино XXI века - преодоление г
@@ -355,7 +314,7 @@ URL:https://t.me/signalkld/12600
 END:VEVENT
 BEGIN:VEVENT
 UID:445f6fa1bd1de6416e15@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Лекторий «Научно-популярный город»
@@ -371,7 +330,7 @@ URL:https://t.me/signalkld/12610
 END:VEVENT
 BEGIN:VEVENT
 UID:eea7663ebfd72ff860f5@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Лекторий «Научно-популярный город»
@@ -387,7 +346,7 @@ URL:https://t.me/signalkld/12610
 END:VEVENT
 BEGIN:VEVENT
 UID:48d63e2f63115c95c52a@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261219T100000Z
 DTEND:20261219T110000Z
 SUMMARY:Предновогодний виниловый маркет
@@ -401,7 +360,7 @@ URL:https://t.me/signalkld/12587
 END:VEVENT
 BEGIN:VEVENT
 UID:2708d0bc436a8f10a8d8@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Лекторий «Научно-популярный город»
@@ -416,8 +375,24 @@ DESCRIPTION:Лекторий Школы искусств и культур
 URL:https://t.me/signalkld/12610
 END:VEVENT
 BEGIN:VEVENT
+UID:9e1cd19606ad8e3bdbf2@signal-schedule
+DTSTAMP:20261205T181909Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Ведьмин круг
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Стратегическая настольная игра\, г
+ де участники выступают в роли ведьм\, соб
+ ирающих силы у магического камня. Игрока
+ м предстоит размещать символы в котле\, о
+ тправлять ведьм в магический круг и соби
+ рать кристаллы. Правила объясняются пер
+ ед началом игры.\nhttps://t.me/signalkld/12623
+URL:https://t.me/signalkld/12623
+END:VEVENT
+BEGIN:VEVENT
 UID:079cdd1b5023715d2a47@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261220T120000Z
 DTEND:20261220T130000Z
 SUMMARY:День Хогвартса 3
@@ -433,7 +408,7 @@ URL:https://t.me/signalkld/12608
 END:VEVENT
 BEGIN:VEVENT
 UID:087c0ca3ee70ab6e57a6@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261220T130000Z
 DTEND:20261220T140000Z
 SUMMARY:Wizzard Мафия
@@ -448,7 +423,7 @@ URL:https://t.me/signalkld/12621
 END:VEVENT
 BEGIN:VEVENT
 UID:f6838f4252534dbd84a4@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261221T170000Z
 DTEND:20261221T180000Z
 SUMMARY:НОВОГОДНЯЯ ВЕЧЕРИНКА!
@@ -461,7 +436,7 @@ URL:https://t.me/signalkld/12570
 END:VEVENT
 BEGIN:VEVENT
 UID:181e570b2012d7d2545b@signal-schedule
-DTSTAMP:20261204T201152Z
+DTSTAMP:20261205T181909Z
 DTSTART:20261226T140000Z
 DTEND:20261226T150000Z
 SUMMARY:Гаражка контрабандистов
