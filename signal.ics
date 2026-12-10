@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:3c104a3efbeabb841618@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261203T170000Z
 DTEND:20261203T180000Z
 SUMMARY:Спектакль «Маленькие девочки дышат 
@@ -24,7 +24,7 @@ URL:https://t.me/signalkld/12566
 END:VEVENT
 BEGIN:VEVENT
 UID:ef06cfb4ddb7f908c642@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261203T170000Z
 DTEND:20261203T180000Z
 SUMMARY:Death Cafe
@@ -39,7 +39,7 @@ URL:https://t.me/signalkld/12585
 END:VEVENT
 BEGIN:VEVENT
 UID:d3d58cf4aaa1e1677ed7@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261203T170000Z
 DTEND:20261203T180000Z
 SUMMARY:Спектакль по новеллам Поля Фурнеля
@@ -54,7 +54,7 @@ URL:https://t.me/signalkld/12604
 END:VEVENT
 BEGIN:VEVENT
 UID:291c618d4fdfd7a5de35@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261205T110000Z
 DTEND:20261205T120000Z
 SUMMARY:English Café: Nature Is Weird!
@@ -70,7 +70,7 @@ URL:https://t.me/signalkld/12605
 END:VEVENT
 BEGIN:VEVENT
 UID:6acdcf144f530704cc19@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261205T173000Z
 DTEND:20261205T183000Z
 SUMMARY:Забавные игры
@@ -85,7 +85,7 @@ URL:https://t.me/signalkld/12602
 END:VEVENT
 BEGIN:VEVENT
 UID:1ece85291880b07bdce2@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261206T123000Z
 DTEND:20261206T133000Z
 SUMMARY:Парфюмерный практикум
@@ -100,7 +100,7 @@ URL:https://t.me/signalkld/12571
 END:VEVENT
 BEGIN:VEVENT
 UID:62ac381492fac841e53f@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261206T170000Z
 DTEND:20261206T180000Z
 SUMMARY:Киноклуб «За кадром»: «Каток и скрип
@@ -116,7 +116,7 @@ URL:https://t.me/signalkld/12612
 END:VEVENT
 BEGIN:VEVENT
 UID:fcc896d0e6494a87c3a1@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:English Expeditions: FINE ARTS
@@ -132,7 +132,7 @@ URL:https://t.me/signalkld/12622
 END:VEVENT
 BEGIN:VEVENT
 UID:3ad709407f3f6308ef40@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261207T150000Z
 DTEND:20261207T170000Z
 SUMMARY:Вечерняя встреча English Expeditions
@@ -145,7 +145,7 @@ URL:https://t.me/signalkld/12627
 END:VEVENT
 BEGIN:VEVENT
 UID:bd1f3394b7939b9827eb@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261207T170000Z
 DTEND:20261207T180000Z
 SUMMARY:ДЕЛАЕМ СЕБЕ ПОДАРОК
@@ -159,7 +159,7 @@ URL:https://t.me/signalkld/12570
 END:VEVENT
 BEGIN:VEVENT
 UID:bc073ac1fa641b94f58e@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261207T170000Z
 DTEND:20261207T180000Z
 SUMMARY:Хочу\, могу\, попробую!
@@ -174,7 +174,7 @@ URL:https://t.me/signalkld/12599
 END:VEVENT
 BEGIN:VEVENT
 UID:79a0844d2bf703645c0c@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261208T140000Z
 DTEND:20261208T150000Z
 SUMMARY:Мастерская новогоднего декора
@@ -189,7 +189,7 @@ URL:https://t.me/signalkld/12611
 END:VEVENT
 BEGIN:VEVENT
 UID:91bdae7590f043548ee7@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261208T163000Z
 DTEND:20261208T173000Z
 SUMMARY:Кофейная лекция
@@ -202,24 +202,8 @@ DESCRIPTION:Лекция о кофе: история от агрокуль
 URL:https://t.me/signalkld/12614
 END:VEVENT
 BEGIN:VEVENT
-UID:56d5d1e759e6b042286f@signal-schedule
-DTSTAMP:20261209T170440Z
-DTSTART:20261209T080000Z
-DTEND:20261209T090000Z
-SUMMARY:Школа Проводничества «Гений места»
-LOCATION:Башня\, Горького 116\, Калининград
-DESCRIPTION:Интенсив по созданию городского п
- роекта\, где участники учатся знакомитьс
- я с мастерами и организовывать визиты к 
- ним. Дина Лях и Свят Мурунов покажут\, как
-  работать с деталями\, проводить интервь
- ю и выстраивать роли хозяина\, проводник
- а и координатора.\nhttps://t.me/signalkld/12521
-URL:https://t.me/signalkld/12521
-END:VEVENT
-BEGIN:VEVENT
 UID:70e6439fcbfe4cadd0da@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261209T160000Z
 DTEND:20261209T170000Z
 SUMMARY:Публичная дискуссия о метамодерне
@@ -235,7 +219,7 @@ URL:https://t.me/signalkld/12618
 END:VEVENT
 BEGIN:VEVENT
 UID:f7e459b7ce057c07cfea@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261209T170000Z
 DTEND:20261209T180000Z
 SUMMARY:Книжный клуб «Коллективное Сознател
@@ -253,7 +237,7 @@ URL:https://t.me/signalkld/12624
 END:VEVENT
 BEGIN:VEVENT
 UID:6073122a31d4e368778f@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261209T180000Z
 DTEND:20261209T190000Z
 SUMMARY:Запись подкаста про гения места
@@ -265,24 +249,8 @@ DESCRIPTION:Живой разговор Дины Лях и Свята Му
 URL:https://t.me/signalkld/12636
 END:VEVENT
 BEGIN:VEVENT
-UID:83be8c18c75316d56a86@signal-schedule
-DTSTAMP:20261209T170440Z
-DTSTART:20261210T080000Z
-DTEND:20261210T090000Z
-SUMMARY:Школа Проводничества «Гений места»
-LOCATION:Башня\, Горького 116\, Калининград
-DESCRIPTION:Интенсив по созданию городского п
- роекта\, где участники учатся знакомитьс
- я с мастерами и организовывать визиты к 
- ним. Дина Лях и Свят Мурунов покажут\, как
-  работать с деталями\, проводить интервь
- ю и выстраивать роли хозяина\, проводник
- а и координатора.\nhttps://t.me/signalkld/12521
-URL:https://t.me/signalkld/12521
-END:VEVENT
-BEGIN:VEVENT
 UID:feb71ba1086f4e362604@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261210T170000Z
 DTEND:20261210T180000Z
 SUMMARY:Спектакль «Маленькие девочки дышат 
@@ -297,7 +265,7 @@ URL:https://t.me/signalkld/12566
 END:VEVENT
 BEGIN:VEVENT
 UID:fcd270e149c3e9899881@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261210T170000Z
 DTEND:20261210T180000Z
 SUMMARY:Польское кино XXI века - преодоление г
@@ -313,7 +281,7 @@ URL:https://t.me/signalkld/12600
 END:VEVENT
 BEGIN:VEVENT
 UID:fba077bd4e7399cf3f27@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261210T170000Z
 DTEND:20261210T180000Z
 SUMMARY:Спектакль по новеллам Поля Фурнеля
@@ -327,8 +295,21 @@ DESCRIPTION:Спектакль по сборнику новелл фран
 URL:https://t.me/signalkld/12604
 END:VEVENT
 BEGIN:VEVENT
+UID:8972aef93da0be8a7b9d@signal-schedule
+DTSTAMP:20261210T134423Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Показ фильма «Троя»
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Просмотр блокбастера «Троя» Вольф
+ ганга Петерсена. Перед фильмом пройдет л
+ екция и квиз на тему исторических фильмо
+ в.\nhttps://t.me/signalkld/12647
+URL:https://t.me/signalkld/12647
+END:VEVENT
+BEGIN:VEVENT
 UID:ba5fbc1a8d8fbabbfcc8@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261211T150000Z
 DTEND:20261211T180000Z
 SUMMARY:Немецко-русский языковой тандем
@@ -341,7 +322,7 @@ URL:https://t.me/signalkld/12629
 END:VEVENT
 BEGIN:VEVENT
 UID:55f972642494311a5006@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261211T183000Z
 DTEND:20261211T193000Z
 SUMMARY:Киноклуб: Троя
@@ -354,7 +335,7 @@ URL:https://t.me/signalkld/12640
 END:VEVENT
 BEGIN:VEVENT
 UID:ddd8c50e7c04cb971967@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261212T110000Z
 DTEND:20261212T120000Z
 SUMMARY:English Cafe: о еде
@@ -366,8 +347,24 @@ DESCRIPTION:Встреча разговорного клуба English Cafe
 URL:https://t.me/signalkld/12641
 END:VEVENT
 BEGIN:VEVENT
+UID:ca0237c7830e9b58aabc@signal-schedule
+DTSTAMP:20261210T134423Z
+DTSTART:20261212T120000Z
+DTEND:20261212T153000Z
+SUMMARY:5 лет «ТеплоСети»
+LOCATION:ТеплоСеть\, Советск\, ул. Ленина\, 23\, К
+ алининград
+DESCRIPTION:Празднование пятилетия арт-простр
+ анства «ТеплоСеть». В программе встреча 
+ команды\, воспоминания о создании проект
+ а и обсуждение будущих идей. Приглашаютс
+ я все\, кто был причастен к развитию прос
+ транства.\nhttps://t.me/signalkld/12646
+URL:https://t.me/signalkld/12646
+END:VEVENT
+BEGIN:VEVENT
 UID:d33c07d9783147baa19c@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261213T173000Z
 DTEND:20261213T183000Z
 SUMMARY:Киноклуб: Одиссея
@@ -380,7 +377,7 @@ URL:https://t.me/signalkld/12640
 END:VEVENT
 BEGIN:VEVENT
 UID:445f6fa1bd1de6416e15@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Лекторий «Научно-популярный город»
@@ -395,8 +392,22 @@ DESCRIPTION:Лекторий Школы искусств и культур
 URL:https://t.me/signalkld/12610
 END:VEVENT
 BEGIN:VEVENT
+UID:d5ba2ef3b4c059513106@signal-schedule
+DTSTAMP:20261210T134423Z
+DTSTART:20261218T150000Z
+DTEND:20261218T160000Z
+SUMMARY:Лекция «Стадионы Кенигсберга»
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Лекция Дмитрия Козлова о стадиона
+ х Кенигсберга и спорте в Восточной Европ
+ е начала XX века. Мероприятие проходит в р
+ амках лектория Школы искусств «Научно-п
+ опулярный город».\nhttps://t.me/signalkld/12648
+URL:https://t.me/signalkld/12648
+END:VEVENT
+BEGIN:VEVENT
 UID:c7d9f35b15206439c5d3@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261218T170000Z
 DTEND:20261218T180000Z
 SUMMARY:ТИГР В КОМНАТЕ: выставка-читка
@@ -408,8 +419,23 @@ DESCRIPTION:Восемь калининградских писателей
 URL:https://t.me/signalkld/12639
 END:VEVENT
 BEGIN:VEVENT
+UID:7618a10144283badc8c9@signal-schedule
+DTSTAMP:20261210T134423Z
+DTSTART:20261218T170000Z
+DTEND:20261218T180000Z
+SUMMARY:Лекция «Кругом возможно искусство»
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Лекция Глеба Ершова о героях андег
+ раунда и звездах современной российской
+  художественной сцены. Мероприятие прох
+ одит в рамках лектория Школы искусств «Н
+ аучно-популярный город».\nhttps://t.me/signalkld/1264
+ 8
+URL:https://t.me/signalkld/12648
+END:VEVENT
+BEGIN:VEVENT
 UID:eea7663ebfd72ff860f5@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Лекторий «Научно-популярный город»
@@ -425,7 +451,7 @@ URL:https://t.me/signalkld/12610
 END:VEVENT
 BEGIN:VEVENT
 UID:48d63e2f63115c95c52a@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261219T100000Z
 DTEND:20261219T110000Z
 SUMMARY:Предновогодний виниловый маркет
@@ -438,8 +464,51 @@ DESCRIPTION:Предновогодний маркет винила и CD.
 URL:https://t.me/signalkld/12587
 END:VEVENT
 BEGIN:VEVENT
+UID:fb167548de5830067389@signal-schedule
+DTSTAMP:20261210T134423Z
+DTSTART:20261219T120000Z
+DTEND:20261219T130000Z
+SUMMARY:Лекция «Литература оптом»
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Лекция Елены Глуховской о писател
+ ях\, читателях и экономике литературы в н
+ ачале XX века. Мероприятие проходит в рам
+ ках лектория Школы искусств «Научно-поп
+ улярный город».\nhttps://t.me/signalkld/12648
+URL:https://t.me/signalkld/12648
+END:VEVENT
+BEGIN:VEVENT
+UID:d4700d1d7da6aeef1cc4@signal-schedule
+DTSTAMP:20261210T134423Z
+DTSTART:20261219T140000Z
+DTEND:20261219T150000Z
+SUMMARY:Лекция «Живая ячейка»
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Лекция Елены Грачевой о том\, как п
+ етербургские экскурсионисты исследовал
+ и районы города в 1920-х годах. Мероприятие
+  проходит в рамках лектория Школы искусс
+ тв «Научно-популярный город».\nhttps://t.me/signa
+ lkld/12648
+URL:https://t.me/signalkld/12648
+END:VEVENT
+BEGIN:VEVENT
+UID:2a0b18a1e8b76092716f@signal-schedule
+DTSTAMP:20261210T134423Z
+DTSTART:20261219T160000Z
+DTEND:20261219T170000Z
+SUMMARY:Лекция «Юргис Балтрушайтис»
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Лекция Наталии Мазур о Юргисе Балт
+ рушайтисе и искусствеведении без границ
+ . Мероприятие проходит в рамках лектория
+  Школы искусств «Научно-популярный горо
+ д».\nhttps://t.me/signalkld/12648
+URL:https://t.me/signalkld/12648
+END:VEVENT
+BEGIN:VEVENT
 UID:2708d0bc436a8f10a8d8@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Лекторий «Научно-популярный город»
@@ -455,7 +524,7 @@ URL:https://t.me/signalkld/12610
 END:VEVENT
 BEGIN:VEVENT
 UID:9e1cd19606ad8e3bdbf2@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Ведьмин круг
@@ -471,7 +540,7 @@ URL:https://t.me/signalkld/12623
 END:VEVENT
 BEGIN:VEVENT
 UID:25a6e82ac7cbe7427c16@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261220T093000Z
 DTEND:20261220T150000Z
 SUMMARY:НРИ ЭПИК: Осада замка
@@ -487,7 +556,7 @@ URL:https://t.me/signalkld/12625
 END:VEVENT
 BEGIN:VEVENT
 UID:079cdd1b5023715d2a47@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261220T120000Z
 DTEND:20261220T130000Z
 SUMMARY:День Хогвартса 3
@@ -502,8 +571,23 @@ DESCRIPTION:Тематическое мероприятие по вселе
 URL:https://t.me/signalkld/12608
 END:VEVENT
 BEGIN:VEVENT
+UID:6b2f8240e1535828e463@signal-schedule
+DTSTAMP:20261210T134423Z
+DTSTART:20261220T120000Z
+DTEND:20261220T130000Z
+SUMMARY:Лекция «Электронная лира»
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Лекция Бориса Орехова и презентац
+ ия книги «Электронная лира» о том\, как и 
+ зачем искусственный интеллект пишет сти
+ хи. Мероприятие проходит в рамках лектор
+ ия Школы искусств «Научно-популярный го
+ род».\nhttps://t.me/signalkld/12648
+URL:https://t.me/signalkld/12648
+END:VEVENT
+BEGIN:VEVENT
 UID:087c0ca3ee70ab6e57a6@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261220T130000Z
 DTEND:20261220T140000Z
 SUMMARY:Wizzard Мафия
@@ -517,8 +601,23 @@ DESCRIPTION:Детективная психологическая игра
 URL:https://t.me/signalkld/12621
 END:VEVENT
 BEGIN:VEVENT
+UID:838d5b0c8270a4df5b23@signal-schedule
+DTSTAMP:20261210T134423Z
+DTSTART:20261220T140000Z
+DTEND:20261220T150000Z
+SUMMARY:Дискуссия о наследии города
+LOCATION:Сигнал\, Леонова 22\, Калининград
+DESCRIPTION:Дискуссия при участии Льва Шилова 
+ и Святослава Мурунова о переосмыслении 
+ наследия современного города. Мероприят
+ ие проходит в рамках лектория Школы иску
+ сств «Научно-популярный город».\nhttps://t.me/s
+ ignalkld/12648
+URL:https://t.me/signalkld/12648
+END:VEVENT
+BEGIN:VEVENT
 UID:f6838f4252534dbd84a4@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261221T170000Z
 DTEND:20261221T180000Z
 SUMMARY:НОВОГОДНЯЯ ВЕЧЕРИНКА!
@@ -531,7 +630,7 @@ URL:https://t.me/signalkld/12570
 END:VEVENT
 BEGIN:VEVENT
 UID:181e570b2012d7d2545b@signal-schedule
-DTSTAMP:20261209T170440Z
+DTSTAMP:20261210T134423Z
 DTSTART:20261226T140000Z
 DTEND:20261226T150000Z
 SUMMARY:Гаражка контрабандистов
