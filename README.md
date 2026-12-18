@@ -1,10 +1,12 @@
 # Расписание Сигнала
 
-Афиша событий Сигнала и соседних площадок Калининграда. События и афиши берутся из открытых постов
-канала https://t.me/signalkld.
+Афиша событий Сигнала и соседних площадок Калининграда. Из открытых постов [@signalkld](https://t.me/signalkld) собираются веб-страница и календарь с общей датой обновления.
 
-Сайт: https://alexhenderson555.github.io/signal-schedule/
-Подписка на календарь: https://alexhenderson555.github.io/signal-schedule/signal.ics
+[Открыть афишу](https://alexhenderson555.github.io/signal-schedule/) · [Подписаться на календарь](https://alexhenderson555.github.io/signal-schedule/signal.ics) · [События для проверки](review.md)
+
+![Афиша Сигнала](og.png)
+
+Чтобы получать изменения, добавьте адрес `https://alexhenderson555.github.io/signal-schedule/signal.ics` в календарное приложение как подписку по URL. Импорт скачанного файла сохранит только текущие события.
 
 ## Как это работает
 
