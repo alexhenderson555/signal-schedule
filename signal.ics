@@ -437,21 +437,6 @@ DESCRIPTION:Стратегическая настольная игра пр
 URL:https://t.me/signalkld/12662
 END:VEVENT
 BEGIN:VEVENT
-UID:087c0ca3ee70ab6e57a6@signal-schedule
-DTSTAMP:20261225T102431Z
-DTSTART:20261220T130000Z
-DTEND:20261220T140000Z
-SUMMARY:Wizzard Мафия
-LOCATION:Сигнал\, Леонова 22\, Калининград
-DESCRIPTION:Детективная психологическая игра 
- «Мафия» в стилистике мира Гарри Поттера\
- , проходящая в рамках Дня Хогвартса. Учас
- тникам предстоит вычислять Пожирателей 
- Смерти или Одиночек. Мастер игры объясни
- т правила на месте.\nhttps://t.me/signalkld/12621
-URL:https://t.me/signalkld/12621
-END:VEVENT
-BEGIN:VEVENT
 UID:838d5b0c8270a4df5b23@signal-schedule
 DTSTAMP:20261225T102431Z
 DTSTART:20261220T140000Z
