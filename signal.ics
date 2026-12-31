@@ -8,37 +8,6 @@ X-WR-TIMEZONE:Europe/Kaliningrad
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:36d855f4df76d22f31f0@signal-schedule
-DTSTAMP:20261230T180436Z
-DTSTART:20261223T163000Z
-DTEND:20261223T173000Z
-SUMMARY:Лекция-дегустация о кофе
-LOCATION:Башня\, Горького 116\, Калининград
-DESCRIPTION:Лекция об истории кофе\, трех волна
- х кофейной культуры\, различиях между об
- ычным кофе и specialty. Разбор вопросов о вку
- се\, обжарке и ценообразовании.\nhttps://t.me/sig
- nalkld/12704
-URL:https://t.me/signalkld/12704
-END:VEVENT
-BEGIN:VEVENT
-UID:b4fb99cd864cd7323510@signal-schedule
-DTSTAMP:20261230T180436Z
-DTSTART:20261223T170000Z
-DTEND:20261223T180000Z
-SUMMARY:Книжный клуб «Коллективное Сознател
- ьное»
-LOCATION:Башня\, Горького 116\, Калининград
-DESCRIPTION:Встреча книжного клуба для обсужд
- ения популярной психологии. Участники ч
- итают выбранные главы заранее\, а на встр
- ече разбирают идеи авторов и делятся лич
- ным опытом. В этот раз обсуждают книгу Ан
- дрея Курпатова «Красная таблетка».\nhttps://
- t.me/signalkld/12752
-URL:https://t.me/signalkld/12752
-END:VEVENT
-BEGIN:VEVENT
 UID:67c343406663cb8d7507@signal-schedule
 DTSTAMP:20261230T180436Z
 DTSTART:20261224T170000Z
